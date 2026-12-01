@@ -28,6 +28,8 @@ Un solo file Python · solo libreria standard · sola lettura · nessuna rete.
 > da fare prima di installare (metodo adattato da SKILL++,
 > [arXiv:2611.00544](https://arxiv.org/abs/2611.00544)).
 
+> **Terzo strumento: [copertura/](copertura/).** Copertura delle righe di script Python con la sola libreria standard: un file, niente da installare, codici di uscita usabili come cancello (Python 3.12+).
+
 ## Perché conta
 
 All'avvio di una sessione Claude Code passa al modello l'elenco delle skill disponibili, una voce per skill:
