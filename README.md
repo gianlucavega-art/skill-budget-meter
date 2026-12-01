@@ -27,6 +27,8 @@ One Python file · standard library only · read-only · no network.
 > A read-only lexical check of your skill names and descriptions, run before you install (method
 > adapted from SKILL++, [arXiv:2611.00544](https://arxiv.org/abs/2611.00544)).
 
+> **Third tool: [copertura/](copertura/).** Line coverage for Python scripts with the standard library only: one file, nothing to install, exit codes usable as a gate (Python 3.12+).
+
 ## Why it matters
 
 When a session starts, Claude Code gives the model a listing of the available skills, one entry each:
